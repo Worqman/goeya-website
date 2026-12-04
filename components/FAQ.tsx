@@ -11,12 +11,12 @@ const faqs = [
   {
     question: "How do credits work?",
     answer:
-      "Every lifetime plan includes 3,000 Eya credits each month. Credits are used for outreach, AI replies, and other actions in the platform, and they renew automatically every month.",
+      "Lifetime Access includes 3,000 credits shared by your workspace. Outreach and AI replies use credits. Your balance resets on the same date each month as your purchase, or on the last day of a shorter month. Unused credits do not roll over.",
   },
   {
     question: "What happens when I use all my credits?",
     answer:
-      "When you reach your monthly limit, sending pauses until your credits renew at the start of the next month. Your lifetime access and conversations stay in place.",
+      "Actions that use credits won't send while your balance is zero. Your credits renew on your monthly reset date. Your Lifetime Access and conversations stay in place.",
   },
   {
     question: "Is this really a one-time payment?",
@@ -31,7 +31,7 @@ const faqs = [
   {
     question: "Can I use Eya for my agency or team?",
     answer:
-      "Yes. Agencies and teams can use Eya to run outreach, manage conversations, and keep follow-ups moving across clients and campaigns.",
+      "Yes. Lifetime Access includes one workspace, up to three invited teammates in addition to the owner, and up to three connected LinkedIn accounts. Separate client workspaces are not included.",
   },
 ];
 
