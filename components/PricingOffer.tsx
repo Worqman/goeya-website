@@ -1,6 +1,8 @@
 const leftFeatures = [
   "Lifetime access to Eya",
   "3,000 credits every month",
+  "One workspace with up to 3 invited teammates",
+  "Up to 3 connected LinkedIn accounts",
   "LinkedIn outreach automation",
   "AI-powered conversations",
 ];

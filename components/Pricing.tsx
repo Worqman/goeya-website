@@ -9,7 +9,7 @@ export default function Pricing() {
           3,000 credits. Every month. For life.
         </h2>
         <p className="mx-auto mt-4 max-w-[560px] text-[16px] leading-7 text-white/50">
-          Every plan includes 3,000 Eya credits, automatically renewed each month — yours for life.
+          Lifetime Access includes 3,000 shared Eya credits, renewed on your monthly purchase anniversary.
         </p>
       </div>
     </section>
